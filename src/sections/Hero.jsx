@@ -30,15 +30,15 @@ function Hero() {
         <div className="mt-6 h-12 text-2xl md:text-4xl font-semibold text-white">
           <TypeAnimation
             sequence={[
-              "React Developer",
-              2000,
-              "AI Powered Developer",
-              2000,
-              "Frontend Engineer",
-              2000,
-              "Full Stack Developer",
-              2000,
-            ]}
+  "Full Stack Developer",
+  2000,
+  "React Developer",
+  2000,
+  "AI Project Builder",
+  2000,
+  "Building AI-Powered Web Applications",
+  2000,
+]}
             speed={50}
             repeat={Infinity}
           />

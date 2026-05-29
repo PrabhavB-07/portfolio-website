@@ -13,7 +13,6 @@ function Skills() {
     "GitHub",
     "Vite",
     "Firebase",
-    "Machine Learning",
   ];
 
   return (
