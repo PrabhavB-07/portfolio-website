@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 
 import tailorcv from "../assets/tailorcv.jpg";
-import calculator from "../assets/calculator.jpg";
-import portfolio from "../assets/portfolio.jpg";
+import calculator from "../assets/calculator.png";
+import portfolio from "../assets/portfolio.png";
 
 function Projects() {
   const projects = [
