@@ -1,5 +1,8 @@
 import { motion } from "framer-motion";
+
 import tailorcv from "../assets/tailorcv.jpg";
+import calculator from "../assets/calculator.jpg";
+import portfolio from "../assets/portfolio.jpg";
 
 function Projects() {
   const projects = [
@@ -18,20 +21,20 @@ function Projects() {
       description:
         "A responsive calculator built using HTML, CSS and JavaScript with a modern glassmorphism-inspired interface.",
       tech: "HTML • CSS • JavaScript",
-      image: null,
+      image: calculator,
       featured: false,
       live: "https://prabhavb-07.github.io/calculator-app/",
-      github: "https://github.com/PrabhavB-07/calculator-app",
+      github: "https://github.com/PrabhavB-07/calculator-app.git",
     },
     {
       title: "Portfolio Website",
       description:
-        "My personal portfolio website built using React, Tailwind CSS, Framer Motion and Vite. Currently under active development.",
+        "Personal portfolio website built using React, Tailwind CSS, Framer Motion and Vite.",
       tech: "React • Tailwind • Framer Motion",
-      image: null,
+      image: portfolio,
       featured: false,
-      live: null,
-      github: null,
+      live: "https://portfolio-website-theta-sooty-99.vercel.app",
+      github: "https://github.com/PrabhavB-07/portfolio-website.git",
     },
   ];
 
@@ -62,15 +65,11 @@ function Projects() {
                 </div>
               )}
 
-              {project.image ? (
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-52 object-cover"
-                />
-              ) : (
-                <div className="h-52 bg-gradient-to-r from-purple-600/30 to-cyan-600/30"></div>
-              )}
+              <img
+                src={project.image}
+                alt={project.title}
+                className="w-full h-52 object-cover"
+              />
 
               <div className="p-6">
                 <h3 className="text-2xl font-bold mb-3">
@@ -86,31 +85,23 @@ function Projects() {
                 </p>
 
                 <div className="flex gap-3">
-                  {project.live ? (
-                    <a
-                      href={project.live}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex-1 text-center py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-600 hover:scale-105 transition"
-                    >
-                      Live Demo
-                    </a>
-                  ) : (
-                    <div className="flex-1 text-center py-3 rounded-xl bg-zinc-800 text-gray-400">
-                      In Progress
-                    </div>
-                  )}
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex-1 text-center py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-600 hover:scale-105 transition"
+                  >
+                    Live Demo
+                  </a>
 
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex-1 text-center py-3 rounded-xl border border-zinc-700 hover:border-purple-500 transition"
-                    >
-                      GitHub
-                    </a>
-                  )}
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex-1 text-center py-3 rounded-xl border border-zinc-700 hover:border-purple-500 transition"
+                  >
+                    GitHub
+                  </a>
                 </div>
               </div>
             </motion.div>
